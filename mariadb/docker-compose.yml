@@ -3,8 +3,7 @@
 # Password: root
 
 # Interactive session:
-# docker run -it --rm mariadb mariadb --host host --user root --password
-# while compose is running
+# docker exec -it mariadb mariadb
 
 # WARNING: Enabling MARIADB_ALLOW_EMPTY_ROOT_PASSWORD is HIGHLY INSECURE!
 # This setting allows the root user to access the database without a password, posing a serious security risk.

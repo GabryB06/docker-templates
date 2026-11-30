@@ -2,6 +2,10 @@
 # User: root
 # Password: root
 
+# Interactive session:
+# docker exec -it mysql mysql -u root
+# docker exec -it mysql mysql -u root -p
+
 # WARNING: Enabling MYSQL_ALLOW_EMPTY_PASSWORD is HIGHLY INSECURE!
 # This setting allows the root user to access the database without a password, posing a serious security risk.
 # Use only in trusted, isolated, and temporary environments (e.g., local development).
